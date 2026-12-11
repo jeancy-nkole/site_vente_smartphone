@@ -1,0 +1,248 @@
+.page-admin {
+    padding: 40px 20px;
+}
+
+.titre-admin {
+    text-align: center;
+    color: var(--rose-principal);
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+
+.section-admin {
+    background: linear-gradient(135deg, var(--noir-clair), var(--gris-fonce));
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.sous-titre-admin {
+    color: var(--or);
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--or);
+    padding-bottom: 10px;
+}
+
+.tableau-commandes {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tableau-administrateurs {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tableau-commandes th,
+.tableau-administrateurs th {
+    background-color: var(--rose-principal);
+    color: var(--texte-clair);
+    padding: 15px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.tableau-commandes td,
+.tableau-administrateurs td {
+    padding: 15px;
+    border-bottom: 1px solid var(--gris);
+    color: var(--texte-clair);
+}
+
+.tableau-commandes tr:nth-child(even),
+.tableau-administrateurs tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.tableau-commandes tr:hover,
+.tableau-administrateurs tr:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.colonne-nom {
+    background-color: rgba(233, 30, 99, 0.1);
+}
+
+.colonne-telephone {
+    background-color: rgba(3, 169, 244, 0.1);
+}
+
+.colonne-adresse {
+    background-color: rgba(255, 215, 0, 0.1);
+}
+
+.colonne-produits {
+    background-color: rgba(76, 175, 80, 0.1);
+}
+
+.colonne-total {
+    background-color: rgba(156, 39, 176, 0.1);
+}
+
+.colonne-date {
+    background-color: rgba(255, 152, 0, 0.1);
+}
+
+.colonne-statut {
+    background-color: rgba(244, 67, 54, 0.1);
+}
+
+.colonne-actions {
+    background-color: rgba(33, 150, 243, 0.1);
+}
+
+/* Styles spécifiques pour le tableau des administrateurs */
+.colonne-id {
+    background-color: rgba(233, 30, 99, 0.1);
+    width: 80px;
+}
+
+.colonne-nom-admin {
+    background-color: rgba(3, 169, 244, 0.1);
+}
+
+.colonne-email {
+    background-color: rgba(255, 215, 0, 0.1);
+}
+
+.colonne-date-admin {
+    background-color: rgba(76, 175, 80, 0.1);
+}
+
+.colonne-actions-admin {
+    background-color: rgba(156, 39, 176, 0.1);
+    width: 150px;
+}
+
+.badge-actuel {
+    background-color: var(--or);
+    color: var(--noir);
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+.texte-inactif {
+    color: var(--texte-gris);
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.statut-select {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border: 1px solid var(--gris);
+    background-color: var(--noir);
+    color: var(--texte-clair);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.statut-select option {
+    background-color: var(--noir);
+    color: var(--texte-clair);
+}
+
+.statut-select:focus {
+    outline: none;
+    border-color: var(--rose-principal);
+}
+
+.bouton-action {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-right: 5px;
+    transition: all 0.3s;
+}
+
+.bouton-supprimer {
+    background-color: #f44336;
+    color: white;
+}
+
+.bouton-supprimer:hover {
+    background-color: #d32f2f;
+}
+
+.message {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.message-succes {
+    background-color: rgba(76, 175, 80, 0.2);
+    color: #4caf50;
+    border: 1px solid #4caf50;
+}
+
+.message-erreur {
+    background-color: rgba(244, 67, 54, 0.2);
+    color: #f44336;
+    border: 1px solid #f44336;
+}
+
+.liens-admin {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.lien-admin {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, var(--bleu-ciel), var(--bleu-fonce));
+    color: var(--texte-clair);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.lien-admin:hover {
+    background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu-ciel));
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .tableau-commandes,
+    .tableau-administrateurs {
+        display: block;
+        overflow-x: auto;
+    }
+    
+    .liens-admin {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .lien-admin {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .tableau-commandes th,
+    .tableau-commandes td,
+    .tableau-administrateurs th,
+    .tableau-administrateurs td {
+        padding: 10px 8px;
+        font-size: 0.9rem;
+    }
+    
+    .colonne-actions-admin {
+        width: 120px;
+    }
+}

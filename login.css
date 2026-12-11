@@ -1,0 +1,100 @@
+
+        /**
+         * STYLES SPÉCIFIQUES À LA PAGE DE CONNEXION
+         * 
+         * Design centré avec une carte de connexion élégante
+         */
+        .page-connexion {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;  /* Prend toute la hauteur de l'écran */
+            padding: 20px;
+        }
+        
+        .carte-connexion {
+            background: linear-gradient(135deg, var(--noir-clair), var(--gris-fonce));
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            width: 100%;
+            max-width: 400px;
+        }
+        
+        .titre-connexion {
+            text-align: center;
+            color: var(--rose-principal);
+            margin-bottom: 30px;
+            font-size: 2rem;
+        }
+        
+        .groupe-formulaire {
+            margin-bottom: 20px;
+        }
+        
+        .groupe-formulaire label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--texte-clair);
+            font-weight: 500;
+        }
+        
+        .groupe-formulaire input {
+            width: 100%;
+            padding: 12px 15px;
+            background-color: var(--noir);
+            border: 1px solid var(--gris);
+            border-radius: 8px;
+            color: var(--texte-clair);
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .groupe-formulaire input:focus {
+            border-color: var(--rose-principal);
+            outline: none;
+        }
+        
+        .bouton-connexion {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, var(--rose-principal), var(--rose-fonce));
+            color: var(--texte-clair);
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 10px;
+        }
+        
+        .bouton-connexion:hover {
+            background: linear-gradient(135deg, var(--rose-fonce), var(--rose-principal));
+        }
+        
+        .message-erreur {
+            background-color: rgba(244, 67, 54, 0.2);
+            color: #f44336;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            text-align: center;
+            border: 1px solid #f44336;
+        }
+        
+        .liens-connexion {
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .liens-connexion a {
+            color: var(--bleu-ciel);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .liens-connexion a:hover {
+            color: var(--bleu-fonce);
+            text-decoration: underline;
+        }

@@ -1,0 +1,412 @@
+/* Styles spécifiques à la page de commande */
+.page-commande {
+    padding: 40px 0;
+}
+.page-commande .conteneur-page .Titre {
+    display: flex;
+    justify-content: center;
+}
+
+.conteneur-formulaire-commande {
+    max-width: 800px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, var(--noir-clair), var(--gris-fonce));
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.section-formulaire {
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid var(--gris);
+}
+
+.section-formulaire h2 {
+    color: var(--rose-principal);
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.grille-champs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.groupe-champ {
+    margin-bottom: 20px;
+}
+
+.groupe-champ.plein-largeur {
+    grid-column: 1 / -1;
+}
+
+.groupe-champ label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--texte-clair);
+    font-weight: 500;
+}
+
+.groupe-champ input, .groupe-champ textarea, .groupe-champ select {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: var(--noir);
+    border: 1px solid var(--gris);
+    border-radius: 8px;
+    color: var(--texte-clair);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.groupe-champ input:focus, .groupe-champ textarea:focus, .groupe-champ select:focus {
+    border-color: var(--rose-principal);
+    outline: none;
+}
+
+/* Styles pour les produits */
+.produit-preselectionne {
+    margin-bottom: 30px;
+}
+
+.produit-preselectionne h3 {
+    color: var(--or);
+    margin-bottom: 15px;
+}
+
+.carte-produit-selection {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--noir);
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid var(--or);
+}
+
+.image-produit-selection {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background-color: var(--noir);
+}
+
+.image-produit-selection img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.details-produit-selection h4 {
+    color: var(--texte-clair);
+    margin-bottom: 5px;
+}
+
+.prix-produit-selection {
+    color: var(--or);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.quantite-produit-selection {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantite-produit-selection label {
+    color: var(--texte-clair);
+    margin-bottom: 0;
+}
+
+.quantite-produit-selection input {
+    width: 80px;
+    text-align: center;
+}
+
+/* LISTE DES PRODUITS DISPONIBLES AVEC DÉFILEMENT */
+.liste-produits-commande h3 {
+    color: var(--or);
+    margin-bottom: 15px;
+}
+
+.produits-disponibles {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-height: 500px;
+    overflow-y: auto;
+    padding: 15px;
+    border: 1px solid var(--gris);
+    border-radius: 10px;
+    background-color: var(--noir);
+}
+
+.produits-disponibles::-webkit-scrollbar {
+    width: 8px;
+}
+
+.produits-disponibles::-webkit-scrollbar-track {
+    background: var(--noir-clair);
+    border-radius: 4px;
+}
+
+.produits-disponibles::-webkit-scrollbar-thumb {
+    background: var(--rose-principal);
+    border-radius: 4px;
+}
+
+.produits-disponibles::-webkit-scrollbar-thumb:hover {
+    background: var(--rose-fonce);
+}
+
+.carte-produit-commande {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--noir-clair);
+    padding: 15px;
+    border-radius: 10px;
+    transition: all 0.3s;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.carte-produit-commande:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    border-color: var(--rose-principal);
+}
+
+.selection-produit {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-produit {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.image-produit-commande {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: var(--noir);
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.image-produit-commande img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.details-produit-commande {
+    flex: 1;
+    min-width: 0;
+}
+
+.details-produit-commande h4 {
+    color: var(--texte-clair);
+    margin-bottom: 5px;
+    font-size: 1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.version-commande {
+    color: var(--texte-gris);
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.prix-produit-commande {
+    color: var(--or);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.quantite-produit-commande {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.quantite-produit-commande label {
+    color: var(--texte-clair);
+    margin-bottom: 0;
+    font-size: 0.9rem;
+}
+
+.input-quantite {
+    width: 70px;
+    text-align: center;
+    padding: 5px;
+    background-color: var(--noir);
+    border: 1px solid var(--gris);
+    border-radius: 5px;
+    color: var(--texte-clair);
+}
+
+/* Section résumé */
+.section-resume {
+    background-color: var(--noir);
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid var(--gris);
+}
+
+.section-resume h2 {
+    color: var(--rose-principal);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.resume-commande {
+    margin-bottom: 25px;
+}
+
+.ligne-resume {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--gris);
+}
+
+.ligne-resume.total {
+    border-bottom: none;
+    border-top: 2px solid var(--or);
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--or);
+    margin-top: 10px;
+    padding-top: 15px;
+}
+
+.bouton-valider-commande {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, var(--rose-principal), var(--rose-fonce));
+    color: var(--texte-clair);
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.bouton-valider-commande:hover {
+    background: linear-gradient(135deg, var(--rose-fonce), var(--rose-principal));
+    transform: translateY(-2px);
+}
+
+.message {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.message.succes {
+    background-color: rgba(76, 175, 80, 0.2);
+    color: #4caf50;
+    border: 1px solid #4caf50;
+}
+
+.message.erreur {
+    background-color: rgba(244, 67, 54, 0.2);
+    color: #f44336;
+    border: 1px solid #f44336;
+}
+
+.erreur-chargement, .aucun-produit-message {
+    color: var(--texte-gris);
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+}
+
+/* RESPONSIVE DESIGN POUR LES ÉCRANS MOBILES */
+@media (max-width: 768px) {
+    .conteneur-formulaire-commande {
+        padding: 20px;
+    }
+    
+    .grille-champs {
+        grid-template-columns: 1fr;
+    }
+    
+    .carte-produit-selection {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .quantite-produit-selection {
+        margin-left: 0;
+    }
+    
+    .produits-disponibles {
+        max-height: 400px;
+        padding: 10px;
+    }
+    
+    .carte-produit-commande {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .details-produit-commande {
+        min-width: 150px;
+    }
+    
+    .quantite-produit-commande {
+        margin-left: auto;
+    }
+    
+    .carte-produit-commande:hover {
+        transform: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .produits-disponibles {
+        max-height: 350px;
+    }
+    
+    .carte-produit-commande {
+        padding: 10px;
+    }
+    
+    .image-produit-commande {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .quantite-produit-commande {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .input-quantite {
+        width: 60px;
+    }
+}

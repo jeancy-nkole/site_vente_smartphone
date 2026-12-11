@@ -1,0 +1,109 @@
+
+        /* STYLES SPÉCIFIQUES À LA PAGE D'AJOUT D'ADMIN */
+        .page-ajout-admin {
+            padding: 40px 20px;
+            max-width: 600px;  /* Limite la largeur pour une meilleure lisibilité */
+            margin: 0 auto;    /* Centre le contenu */
+        }
+        
+        .titre-page {
+            text-align: center;
+            color: var(--rose-principal);
+            margin-bottom: 30px;
+            font-size: 2.2rem;
+        }
+        
+        .carte-formulaire {
+            background: linear-gradient(135deg, var(--noir-clair), var(--gris-fonce));
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .groupe-formulaire {
+            margin-bottom: 20px;
+        }
+        
+        .groupe-formulaire label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--texte-clair);
+            font-weight: 500;
+        }
+        
+        .groupe-formulaire input {
+            width: 100%;
+            padding: 12px 15px;
+            background-color: var(--noir);
+            border: 1px solid var(--gris);
+            border-radius: 8px;
+            color: var(--texte-clair);
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .groupe-formulaire input:focus {
+            border-color: var(--rose-principal);
+            outline: none;
+        }
+        
+        .bouton-submit {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, var(--rose-principal), var(--rose-fonce));
+            color: var(--texte-clair);
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 10px;
+        }
+        
+        .bouton-submit:hover {
+            background: linear-gradient(135deg, var(--rose-fonce), var(--rose-principal));
+        }
+        
+        .message {
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .message-succes {
+            background-color: rgba(76, 175, 80, 0.2);
+            color: #4caf50;
+            border: 1px solid #4caf50;
+        }
+        
+        .message-erreur {
+            background-color: rgba(244, 67, 54, 0.2);
+            color: #f44336;
+            border: 1px solid #f44336;
+        }
+        
+        .liens-nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .lien-nav {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, var(--bleu-ciel), var(--bleu-fonce));
+            color: var(--texte-clair);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .lien-nav:hover {
+            background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu-ciel));
+            transform: translateY(-2px);
+        }
+    

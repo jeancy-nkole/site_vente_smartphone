@@ -1,0 +1,200 @@
+/* Styles spécifiques à la page articles */
+.page-articles {
+    padding: 40px 0;
+}
+
+.conteneur-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.titre-page {
+    text-align: center;
+    font-size: 2.8rem;
+    color: var(--rose-principal);
+    margin-bottom: 10px;
+}
+
+.sous-titre-page {
+    text-align: center;
+    color: var(--texte-gris);
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+}
+
+/* STYLES POUR LES FILTRES */
+.filtres-marques {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.bouton-filtre {
+    padding: 10px 20px;
+    background-color: var(--gris-fonce);
+    color: var(--texte-clair);
+    border: 2px solid var(--gris);
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.bouton-filtre:hover, .bouton-filtre.actif {
+    background-color: var(--rose-principal);
+    border-color: var(--rose-principal);
+    color: var(--texte-clair);
+}
+
+/* GRILLE DES ARTICLES AVEC DISPLAY GRID */
+.grille-articles {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* STYLES POUR CHAQUE CARTE PRODUIT */
+.carte-article {
+    width: 80%;
+    background: linear-gradient(135deg, var(--noir-clair), var(--gris-fonce));
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.carte-article:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.image-article {
+    height: 250px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--noir);
+}
+
+.image-article img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.badge-marque {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: var(--rose-principal);
+    color: var(--texte-clair);
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.details-article {
+    padding: 20px;
+}
+
+.details-article h3 {
+    color: var(--texte-clair);
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    min-height: 50px;
+}
+
+.version-article {
+    color: var(--or);
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.description-article {
+    color: var(--texte-gris);
+    margin-bottom: 15px;
+    line-height: 1.5;
+    min-height: 60px;
+}
+
+.infos-supplementaires {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.prix-article {
+    color: var(--or);
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.stock-article {
+    color: var(--texte-gris);
+    font-size: 0.9rem;
+}
+
+.bouton-acheter {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, var(--bleu-ciel), var(--bleu-fonce));
+    color: var(--texte-clair);
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.bouton-acheter:hover {
+    background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu-ciel));
+    transform: translateY(-2px);
+}
+
+.aucun-produit, .erreur-chargement {
+    text-align: center;
+    grid-column: 1 / -1;
+    padding: 40px;
+    color: var(--texte-gris);
+    font-size: 1.2rem;
+}
+
+/* RESPONSIVE DESIGN POUR LES ÉCRANS MOBILES */
+@media (max-width: 768px) {
+    .titre-page {
+        font-size: 2.2rem;
+    }
+    
+    .filtres-marques {
+        gap: 10px;
+    }
+    
+    .bouton-filtre {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .grille-articles {
+        grid-template-columns: 1fr;
+    }
+    
+    .details-article h3 {
+        min-height: auto;
+    }
+    
+    .description-article {
+        min-height: auto;
+    }
+}
